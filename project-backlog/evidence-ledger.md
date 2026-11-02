@@ -11,7 +11,7 @@ One independently governed evidence ledger defines one strictly ordered lifecycl
 
 | Pass | Status | Pre-pass baseline SHA | Result SHA | PR # | Review-gate closure SHA | Tests/runs | Reviewer |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| MP00 | Locked | | | | | | |
+| MP00 | Pending | | | | | | |
 | MP01 | Locked | | | | | | |
 | MP02 | Locked | | | | | | |
 | MP03 | Locked | | | | | | |
