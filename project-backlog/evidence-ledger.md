@@ -11,7 +11,7 @@ One independently governed evidence ledger defines one strictly ordered lifecycl
 
 | Pass | Status | Pre-pass baseline SHA | Result SHA | PR # | Review-gate closure SHA | Tests/runs | Reviewer |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| MP00 | Locked | | | | | | |
+| MP00 | Completed | `2cded47792c20e260d9b55688696bdd8797c83ca` | `b40852d27b9e38c2abe831c495bd0d13ac5f59cd` | | | Static checks passed for pass order, links and anchors, archive pins, metadata, and the complete diff. Codex independent result review recommended acceptance. | BionicCode |
 | MP01 | Locked | | | | | | |
 | MP02 | Locked | | | | | | |
 | MP03 | Locked | | | | | | |
