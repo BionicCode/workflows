@@ -12,7 +12,7 @@ One independently governed evidence ledger defines one strictly ordered lifecycl
 | Pass | Status | Pre-pass baseline SHA | Result SHA | PR # | Review-gate closure SHA | Tests/runs | Reviewer |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | MP00 | Completed | `2cded47792c20e260d9b55688696bdd8797c83ca` | `b40852d27b9e38c2abe831c495bd0d13ac5f59cd` | 9 | `20efa2e7980adb0af00c6357507347ae49a60962` | Static checks passed for pass order, links and anchors, archive pins, metadata, and the complete diff. Codex independent result review recommended acceptance. | BionicCode |
-| MP01 | Completed | `656a73acd50de40dffa2803b70cf7d5b27ba0fe5` | N/A — review-only; no repository change | | | Corrected written inventory and static validation accepted. Verified 79 consumer and 16 Agent Instructions projections, pinned run and adoption provenance, and Code Style ownership. Codex independent re-review accepted with R01-R03 closed. | BionicCode |
+| MP01 | Completed | `656a73acd50de40dffa2803b70cf7d5b27ba0fe5` | N/A — review-only; no repository change | 10 | `9fff41723f3e69dd29622bef9a71e8bb4b6d2437` | Corrected written inventory and static validation accepted. Verified 79 consumer and 16 Agent Instructions projections, pinned run and adoption provenance, and Code Style ownership. Codex independent re-review accepted with R01-R03 closed. | BionicCode |
 | MP02 | Locked | | | | | | |
 | MP03 | Locked | | | | | | |
 | MP04 | Locked | | | | | | |
